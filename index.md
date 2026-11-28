@@ -64,7 +64,7 @@ description: "Risk, controls, and analytics. More than eight years turning messy
 <div class="container about-grid">
 <div class="about-text" id="what-i-do">
 <h2>About</h2>
-<p>I work across risk, controls, and compliance, and I look for faster, more complete ways to test controls and surface risk. At Fannie Mae I automated IT controls testing, saving an estimated 930 hours a year, and cut audit analytics time by 80% while tripling test coverage. I use IIA-aligned standards to govern AI responsibly, and I leave the judgment with people. CIA. MS Business Analytics (Utah). BS Statistics (BYU). Fluent Spanish.</p>
+<p>I work across risk, controls, and compliance, and I look for faster, more complete ways to test controls and surface risk. At Fannie Mae I automated IT controls testing, saving an estimated 930 hours a year, and cut audit analytics time by 80% while tripling test coverage. I use IIA-aligned standards to govern AI responsibly, and I leave the judgment with people. CIA. MS Business Analytics (Utah). BS Statistics (BYU).</p>
 <p id="beyond-work">Most weekends I'm on a family hike somewhere in Virginia or West Virginia, hiking or fishing, or I'm out for a run. I read a lot: <em>East of Eden</em>, <em>Radical Candor</em>, <em>Dare to Lead</em>, and <em>Never Split the Difference</em> are some of my favorites this year. I'm also a Civil War history buff, and love exploring northern Virginia.</p>
 </div>
 </div>
