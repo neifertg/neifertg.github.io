@@ -86,9 +86,9 @@ description: "Risk, controls, and analytics. More than eight years turning messy
 <div class="timeline-entry" markdown="1">
 <div class="timeline-header"><span class="timeline-role">Senior Risk Analyst &amp; Data Scientist</span><span class="timeline-meta">Fannie Mae · Feb 2022 – Present</span></div>
 
-- Applied machine learning to Splunk event logs across hundreds of millions of records, and tracked change- and issue-management performance against SLAs and business KPIs, surfacing trends that drove control redesign recommendations.
-- Used fuzzy matching in an enterprise data governance audit to find key data elements duplicated across departments; the business adopted the analytic in its own reviews. Used process mining to expose key-person dependencies in a third-party security audit.
-- Saved an estimated 930 hours a year by automating full-population testing of 13 access, change, and incident-management controls, and built tools that automate department operations.
+- Surfaced issues that sampling would miss: employee policy violations in property purchases (fuzzy matching on names and addresses); key data elements duplicated across departments (fuzzy matching; the business adopted the analytic in its own reviews); and key-person dependencies in third-party security (process mining).
+- Flagged concerning trends in 100M+ records: Isolation Forest on server event logs, cohort analysis of privileged access, and issue-theme clustering, volume forecasting, and SLA-breach root-cause analysis in change and issue management.
+- Saved an estimated 930 hours a year by automating full-population testing of 13 access, change, and incident-management controls.
 - Cut audit analytics time by 80% and tripled test coverage with GenAI analytics agents, governed by IIA-aligned AI standards I wrote.
 - Led monthly analytics and data literacy training for CPE credit, open to the 100+ person department.
 </div>
