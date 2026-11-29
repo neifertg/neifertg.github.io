@@ -32,13 +32,13 @@ description: "Risk, controls, and analytics. More than eight years turning messy
 <div class="card-grid">
 <article class="card">
 <h3><a href="https://neifertg.github.io/10k-drift-detector/">10-K disclosure drift</a></h3>
-<p>Compares Item 1A (Risk Factors) and Item 9A (Controls and Procedures) across consecutive Form 10-Ks, then compares those changes between peers in six sectors, including Walmart and Costco. Every finding on the company and peer pages quotes the filing sentence it came from and links to that filing. If a comparison is not supported, the report says so and does not fill the gap.</p>
+<p>Year-over-year 10-K risk-disclosure changes for 12 large companies. Half added new AI risk language.</p>
 <div class="card-links"><a href="https://neifertg.github.io/10k-drift-detector/">Live demo →</a><a href="https://github.com/neifertg/10k-drift-detector">Code →</a></div>
 </article>
 
 <article class="card">
 <h3><a href="https://neifertg.github.io/audit-knowledge-graph/">Audit knowledge graph</a></h3>
-<p>Reconciles a synthetic bank's ERM register and Internal Audit matrices into one map, then asks the same planning questions in a graph and in SQL. The brief shows coverage candidates, repeat issues under different titles, shared-system exposure, and concentrated control ownership. The answers matched in both languages. It labels planted test cases and does not score risk or set the plan. Synthetic data only; not any employer's data.</p>
+<p>Proved out finding hidden risk patterns across a synthetic bank's risk and audit data, such as shared-system exposure and key-person concentration.</p>
 <div class="card-links"><a href="https://neifertg.github.io/audit-knowledge-graph/">Live demo →</a><a href="https://github.com/neifertg/audit-knowledge-graph">Code →</a></div>
 </article>
 
