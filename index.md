@@ -1,15 +1,15 @@
 ---
 layout: default
 title: G. Seth Neifert
-description: "Risk, controls, and analytics. More than eight years turning messy data into insights and efficiencies. CIA, MS Business Analytics."
+description: "Data scientist with 8+ years in statistics, machine learning, and automation, focused on process transformation and governed AI. CIA, MS Business Analytics."
 ---
 
 <section class="hero" id="top">
 <div class="container hero-inner">
 <div class="hero-text">
-<p class="eyebrow">Risk, controls, and analytics</p>
-<h1>Risk, controls, and analytics | Turning messy data into insights and efficiencies | CIA, MS Business Analytics</h1>
-<p class="hero-lede">More than eight years across internal audit, risk, and compliance. I find faster, more complete ways to test controls and surface risk, and I keep the judgment with people.</p>
+<p class="eyebrow">Data science · Process transformation · Governed AI</p>
+<h1>Data scientist turning complex data into insights and efficiencies</h1>
+<p class="hero-lede">More than eight years of statistics, machine learning, and automation in risk and audit. I turn manual processes into analytics that run faster and see more, and I put AI into workflows with proper governance.</p>
 <div class="button-row">
 <a class="button" href="#featured-work">See featured work</a>
 <a class="button-secondary" href="/assets/resume.pdf">Download resume (PDF)</a>
@@ -27,9 +27,17 @@ description: "Risk, controls, and analytics. More than eight years turning messy
 <h2>Featured work</h2>
 <a href="https://github.com/neifertg">All projects on GitHub →</a>
 </div>
-<p class="section-intro">Three projects, then the rest of the analytics tools. The 10-K report tracks how large companies' risk disclosures change from year to year. The knowledge graph links a synthetic bank's risk and audit data to surface hidden risk patterns. The Co-Pilot answers an auditor's question with a single cited response.</p>
+<p class="section-intro">Three projects, then the rest of the analytics tools. The Co-Pilot answers an auditor's question with a single cited response. The 10-K report tracks how large companies' risk disclosures change from year to year. The knowledge graph links a synthetic bank's risk and audit data to surface hidden risk patterns.</p>
 
 <div class="card-grid">
+<article class="card">
+<div class="card-media"><img src="https://raw.githubusercontent.com/neifertg/risk-analytics-portfolio/main/assets/audit-engagement-co-pilot-architecture.svg" alt="A question goes to a Sonnet supervisor, which dispatches to three scoped Haiku sub-agents (sampling, fraud-risk, standards), each calling only its own tools on a shared MCP server; the supervisor reconciles their answers into one cited response." loading="lazy"></div>
+<p class="card-label is-flagship">Flagship</p>
+<h3><a href="https://github.com/neifertg/risk-analytics-portfolio/tree/main/audit-engagement-co-pilot">Audit Engagement Co-Pilot</a></h3>
+<p>An auditor asks one question and gets one cited answer, assembled from sampling, fraud-risk, and standards checks. A Sonnet supervisor dispatches to specialist sub-agents over a real MCP server, with fan-out, reconciliation, and a 6/6 multi-agent eval suite. Deployed live via Docker on Render.</p>
+<div class="card-links"><a href="https://audit-engagement-co-pilot.onrender.com">Live demo →</a><a href="https://github.com/neifertg/risk-analytics-portfolio/tree/main/audit-engagement-co-pilot">Code →</a></div>
+</article>
+
 <article class="card">
 <h3><a href="https://neifertg.github.io/10k-drift-detector/">10-K disclosure drift</a></h3>
 <p>Compares year-over-year changes in Item 1A (Risk Factors) and Item 9A (Controls) for 12 large companies in six sectors, from JPMorgan to Walmart. An AI-drafted brief turns the changes into audit-plan considerations, and it isn't published unless every quote matches the filing. The headline: half the companies added new AI risk language, on both AI governance and AI-driven cyber threats.</p>
@@ -42,13 +50,6 @@ description: "Risk, controls, and analytics. More than eight years turning messy
 <div class="card-links"><a href="https://neifertg.github.io/audit-knowledge-graph/">Live demo →</a><a href="https://github.com/neifertg/audit-knowledge-graph">Code →</a></div>
 </article>
 
-<article class="card">
-<div class="card-media"><img src="https://raw.githubusercontent.com/neifertg/risk-analytics-portfolio/main/assets/audit-engagement-co-pilot-architecture.svg" alt="A question goes to a Sonnet supervisor, which dispatches to three scoped Haiku sub-agents (sampling, fraud-risk, standards), each calling only its own tools on a shared MCP server; the supervisor reconciles their answers into one cited response." loading="lazy"></div>
-<p class="card-label is-flagship">Flagship</p>
-<h3><a href="https://github.com/neifertg/risk-analytics-portfolio/tree/main/audit-engagement-co-pilot">Audit Engagement Co-Pilot</a></h3>
-<p>An auditor asks one question and gets one cited answer, assembled from sampling, fraud-risk, and standards checks. A Sonnet supervisor dispatches to specialist sub-agents over a real MCP server, with fan-out, reconciliation, and a 6/6 multi-agent eval suite. Deployed live via Docker on Render.</p>
-<div class="card-links"><a href="https://audit-engagement-co-pilot.onrender.com">Live demo →</a><a href="https://github.com/neifertg/risk-analytics-portfolio/tree/main/audit-engagement-co-pilot">Code →</a></div>
-</article>
 </div>
 
 <div class="band">
@@ -64,7 +65,7 @@ description: "Risk, controls, and analytics. More than eight years turning messy
 <div class="container about-grid">
 <div class="about-text" id="what-i-do">
 <h2>About</h2>
-<p>I work across risk, controls, and compliance, and I look for faster, more complete ways to test controls and surface risk. At Fannie Mae I automated IT controls testing, saving an estimated 930 hours a year, and cut audit analytics time by 80% while tripling test coverage. I use IIA-aligned standards to govern AI responsibly, and I leave the judgment with people. CIA. MS Business Analytics (Utah). BS Statistics (BYU).</p>
+<p>I'm a data scientist who works where risk, audit, and operations data meet. I match the technique to the problem, using fuzzy matching, process mining, anomaly detection, clustering or forecasting, and several of my analytics now run in the business's own reviews. At Fannie Mae I automated controls testing to save an estimated 930 hours a year, cut analytics time by 80% while tripling coverage, and run monthly data literacy training for the department. CIA. MS Business Analytics (Utah). BS Statistics (BYU).</p>
 <p id="beyond-work">Most weekends I'm on a family hike somewhere in Virginia or West Virginia, hiking or fishing, or I'm out for a run. I read a lot: <em>East of Eden</em>, <em>Radical Candor</em>, <em>Dare to Lead</em>, and <em>Never Split the Difference</em> are some of my favorites this year. I'm also a Civil War history buff, and love exploring northern Virginia.</p>
 </div>
 </div>

@@ -1,15 +1,10 @@
 # G. Seth Neifert
 
-Internal audit & risk analytics professional — automation, AI tooling, and real working projects. This repo is the source for my personal site.
+Source for my personal site: data science, process transformation, and governed AI for risk and audit.
 
-**[View the live site →](https://neifertg.github.io/)**
+**[View the live site](https://neifertg.github.io/)** · [Resume (PDF)](https://neifertg.github.io/assets/resume.pdf)
 
-## Site sections
-
-- **What I Do** — positioning and background
-- **Featured Work** — the [Risk & Audit Analytics Portfolio](https://github.com/neifertg/risk-analytics-portfolio) (two flagship AI projects and six working audit-analytics tools), the [ML Field Guide](https://neifertg.github.io/ml-field-guide/), and [capitan](https://github.com/neifertg/capitan), a plan-first harness that keeps AI coding agents on course
-- **Beyond Work** — life outside work, plus active side projects
-- **Background & Resume** — full experience (including Fannie Mae impact bullets), education, certifications, skills
+The site is one Jekyll page (`index.md`, `_layouts/default.html`, `assets/css/style.scss`). The resume PDF is built from `resume/resume.tex` with pdflatex and committed to `assets/resume.pdf`.
 
 ## Contact
 
