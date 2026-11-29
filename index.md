@@ -27,18 +27,18 @@ description: "Risk, controls, and analytics. More than eight years turning messy
 <h2>Featured work</h2>
 <a href="https://github.com/neifertg">All projects on GitHub →</a>
 </div>
-<p class="section-intro">Three pieces of work, then a link to the rest of the analytics tools. The 10-K report compares public filings and does not fill a gap when a comparison is not supported. The knowledge graph maps a synthetic bank's risks and controls, labels planted tests, and does not score risk or set the plan. The Co-Pilot returns one cited answer from sampling, fraud-risk, and standards checks.</p>
+<p class="section-intro">Three projects, then the rest of the analytics tools. The 10-K report tracks how large companies' risk disclosures change from year to year. The knowledge graph links a synthetic bank's risk and audit data to surface hidden risk patterns. The Co-Pilot answers an auditor's question with a single cited response.</p>
 
 <div class="card-grid">
 <article class="card">
 <h3><a href="https://neifertg.github.io/10k-drift-detector/">10-K disclosure drift</a></h3>
-<p>Year-over-year 10-K risk-disclosure changes for 12 large companies. Half added new AI risk language.</p>
+<p>Compares year-over-year changes in Item 1A (Risk Factors) and Item 9A (Controls) for 12 large companies in six sectors, from JPMorgan to Walmart. An AI-drafted brief turns the changes into audit-plan considerations, and it isn't published unless every quote matches the filing. The headline: half the companies added new AI risk language, on both AI governance and AI-driven cyber threats.</p>
 <div class="card-links"><a href="https://neifertg.github.io/10k-drift-detector/">Live demo →</a><a href="https://github.com/neifertg/10k-drift-detector">Code →</a></div>
 </article>
 
 <article class="card">
 <h3><a href="https://neifertg.github.io/audit-knowledge-graph/">Audit knowledge graph</a></h3>
-<p>Proved out finding hidden risk patterns across a synthetic bank's risk and audit data, such as shared-system exposure and key-person concentration.</p>
+<p>Showed how linked data finds hidden risk patterns in a synthetic bank's risk and audit data, such as shared-system exposure and key-person concentration.</p>
 <div class="card-links"><a href="https://neifertg.github.io/audit-knowledge-graph/">Live demo →</a><a href="https://github.com/neifertg/audit-knowledge-graph">Code →</a></div>
 </article>
 
@@ -86,9 +86,11 @@ description: "Risk, controls, and analytics. More than eight years turning messy
 <div class="timeline-entry" markdown="1">
 <div class="timeline-header"><span class="timeline-role">Senior Risk Analyst &amp; Data Scientist</span><span class="timeline-meta">Fannie Mae · Feb 2022 – Present</span></div>
 
-- Applied machine learning to Splunk-based event-log analysis across hundreds of millions of records to surface hidden behavioral and operational patterns for IT and Operations audits — findings drove substantial control redesign and enhancement recommendations.
-- Saved an estimated 930 hours a year by automating IT controls testing across the full population instead of samples.
-- Cut audit analytics time by 80% and tripled test coverage, and wrote AI governance standards aligned with IIA guidelines.
+- Applied machine learning to Splunk event logs across hundreds of millions of records, and tracked change- and issue-management performance against SLAs and business KPIs, surfacing trends that drove control redesign recommendations.
+- Used fuzzy matching in an enterprise data governance audit to find key data elements duplicated across departments; the business adopted the analytic in its own reviews. Used process mining to expose key-person dependencies in a third-party security audit.
+- Saved an estimated 930 hours a year by automating full-population testing of 13 access, change, and incident-management controls, and built tools that automate department operations.
+- Cut audit analytics time by 80% and tripled test coverage with GenAI analytics agents, governed by IIA-aligned AI standards I wrote.
+- Led monthly analytics and data literacy training open to the 100+ person department.
 </div>
 <div class="timeline-entry" markdown="1">
 <div class="timeline-header"><span class="timeline-role">Senior Internal Auditor – Data Analytics Lead</span><span class="timeline-meta">HealthEquity · Feb 2018 – Feb 2022</span></div>
@@ -138,9 +140,9 @@ description: "Risk, controls, and analytics. More than eight years turning messy
 ### Skills
 
 - **Languages:** Python, R, SQL, PowerShell
-- **AI Engineering & ML:** NLP, Predictive Modeling, Clustering, Anomaly Detection, RAG, Multi-Agent Orchestration, Prompt Engineering, Evals, AI Governance
+- **AI Engineering & ML:** NLP, Predictive Modeling, Clustering, Anomaly Detection, Fuzzy Matching, Process Mining, RAG, Multi-Agent Orchestration, Evals, AI Governance
 - **Cloud & DevOps:** AWS (SageMaker AI, Bedrock), Docker, GitHub Actions (CI)
-- **Platforms & Tools:** VS Code, GitHub Copilot, MCP, Git, Jupyter, Posit (R), Tableau, Jira, Bitbucket, GRC Tools
+- **Platforms & Tools:** Splunk, VS Code, GitHub Copilot, MCP, Git, Posit (R), Tableau, Jira, Bitbucket, GRC Tools
 
 </details>
 </div>
