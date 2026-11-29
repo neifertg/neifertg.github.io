@@ -90,7 +90,7 @@ description: "Risk, controls, and analytics. More than eight years turning messy
 - Used fuzzy matching in an enterprise data governance audit to find key data elements duplicated across departments; the business adopted the analytic in its own reviews. Used process mining to expose key-person dependencies in a third-party security audit.
 - Saved an estimated 930 hours a year by automating full-population testing of 13 access, change, and incident-management controls, and built tools that automate department operations.
 - Cut audit analytics time by 80% and tripled test coverage with GenAI analytics agents, governed by IIA-aligned AI standards I wrote.
-- Led monthly analytics and data literacy training open to the 100+ person department.
+- Led monthly analytics and data literacy training for CPE credit, open to the 100+ person department.
 </div>
 <div class="timeline-entry" markdown="1">
 <div class="timeline-header"><span class="timeline-role">Senior Internal Auditor – Data Analytics Lead</span><span class="timeline-meta">HealthEquity · Feb 2018 – Feb 2022</span></div>
